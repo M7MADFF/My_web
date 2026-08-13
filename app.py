@@ -46,7 +46,7 @@ def notify_admin(message: str):
             timeout=10
         )
     except Exception:
-        pass<
+        pass
 
 # ============== قاعدة البيانات ==============
 DB_FILE = os.path.join(BASE_DIR, "db.json")
